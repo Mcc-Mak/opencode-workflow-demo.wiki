@@ -1,1 +1,3 @@
-Welcome to the opencode-workflow-demo wiki!
+# opencode-workflow-demo
+
+Project documentation is indexed in [TOCTREE](TOCTREE).
