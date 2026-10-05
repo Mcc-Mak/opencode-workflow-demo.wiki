@@ -4,30 +4,30 @@ Index of all project documentation. Every doc in `docs/` is listed here. Add new
 
 ## Project
 
-- [Project Charter](docs/ProjectCharter) — vision, scope, objectives, stakeholders.
-- [User Stories](docs/UserStories) — backlog of user-facing stories.
+- [Project Charter](ProjectCharter) — vision, scope, objectives, stakeholders.
+- [User Stories](UserStories) — backlog of user-facing stories.
 
 ## Requirements & Design
 
-- [Product Requirements Document (PRD)](docs/PRD) — product vision, target users, features, and success metrics.
-- [Software Requirements Specification (SRS)](docs/SRS) — functional and non-functional requirements.
-- [Preliminary Design Review (PDR)](docs/PDR) — design approach and key decisions.
-- [Architecture Decision Records (ADR)](docs/ADR) — log of significant technical decisions.
-- [Architecture](docs/Architecture) — system structure, components, and data flow.
+- [Product Requirements Document (PRD)](PRD) — product vision, target users, features, and success metrics.
+- [Software Requirements Specification (SRS)](SRS) — functional and non-functional requirements.
+- [Preliminary Design Review (PDR)](PDR) — design approach and key decisions.
+- [Architecture Decision Records (ADR)](ADR) — log of significant technical decisions.
+- [Architecture](Architecture) — system structure, components, and data flow.
 
 ## Interface & Data
 
-- [API](docs/API) — API endpoints, request/response contracts.
-- [Schema](docs/Schema) — data schemas and message formats.
-- [Entity Relationship Diagram (ERD)](docs/ERD) — entities and their relationships.
+- [API](API) — API endpoints, request/response contracts.
+- [Schema](Schema) — data schemas and message formats.
+- [Entity Relationship Diagram (ERD)](ERD) — entities and their relationships.
 
 ## Operations
 
-- [Quick Start](docs/QuickStart) — get the project running locally.
-- [Configurations](docs/Configurations) — environment variables and tunable knobs.
-- [CI/CD Pipeline](docs/CICD-Pipeline) — branch model, stages, gates, and secrets.
+- [Quick Start](QuickStart) — get the project running locally.
+- [Configurations](Configurations) — environment variables and tunable knobs.
+- [CI/CD Pipeline](CICD-Pipeline) — branch model, stages, gates, and secrets.
 
 ## Traceability
 
-- [Requirements Traceability Matrix (RTM)](docs/RTM) — requirements mapped to implementation and tests.
-- [Cross-Reference Matrix (CRM)](docs/CRM) — requirements mapped to documents and tests. Keep updated when requirements change.
+- [Requirements Traceability Matrix (RTM)](RTM) — requirements mapped to implementation and tests.
+- [Cross-Reference Matrix (CRM)](CRM) — requirements mapped to documents and tests. Keep updated when requirements change.
